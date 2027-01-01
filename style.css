@@ -5,13 +5,16 @@ html { background: var(--fill); -webkit-text-size-adjust: 100%; }
 body { background: var(--fill); color: #fff; font: 500 17px/1.5 ui-rounded, "SF Pro Rounded", "Nunito", system-ui, sans-serif; }
 main, header, footer { max-width: 760px; margin: 0 auto; padding: 0 20px; }
 header { padding-top: 36px; text-align: center; }
+.language { display: flex; justify-content: flex-end; align-items: center; gap: 8px; margin-top: -20px; font-size: 15px; font-weight: 700; }
+.language[hidden] { display: none; }
+.language select { font: inherit; color: #fff; background: var(--edge); border: 0; border-radius: 14px; padding: 9px 12px; min-height: 44px; }
 header img { width: 150px; height: 150px; }
 h1 { font-size: 40px; font-weight: 800; line-height: 1.1; }
 header p { margin: 10px auto 22px; max-width: 30em; font-size: 19px; }
 h2 { font-size: 24px; font-weight: 800; margin: 40px 0 14px; }
 .button { display: inline-block; background: #fff; color: var(--ink); font-size: 19px; font-weight: 800; text-decoration: none; padding: 13px 24px; border-radius: 18px; box-shadow: 0 5px 0 var(--edge); }
 .button:active { transform: translateY(5px); box-shadow: none; }
-.screens { display: flex; gap: 16px; overflow-x: auto; margin: 40px 0 0; padding: 4px max(20px, calc(50vw - 360px)) 16px; list-style: none; scroll-snap-type: x proximity; scroll-padding: max(20px, calc(50vw - 360px)); scrollbar-color: #fff8 transparent; }
+.screens { display: flex; justify-content: safe center; gap: 16px; overflow-x: auto; margin: 40px 0 0; padding: 4px 20px 16px; list-style: none; scroll-snap-type: x proximity; scroll-padding: 20px; scrollbar-color: #fff8 transparent; }
 .screens li { flex: none; width: 210px; scroll-snap-align: start; text-align: center; font-weight: 700; }
 .screens img { display: block; width: 100%; height: auto; aspect-ratio: 1206 / 2622; margin-bottom: 10px; border: 5px solid var(--ink); border-radius: 32px; }
 .card { background: #fff; color: var(--ink); border-radius: 20px; box-shadow: 0 5px 0 var(--edge); padding: 16px 20px 18px; margin-bottom: 17px; }
@@ -19,5 +22,5 @@ h2 { font-size: 24px; font-weight: 800; margin: 40px 0 14px; }
 .card a { color: var(--edge); font-weight: 700; }
 footer { padding-block: 24px 48px; text-align: center; font-size: 15px; }
 footer a { color: #fff; font-weight: 700; }
-a:focus-visible, .screens:focus-visible { outline: 3px solid #FFD84D; outline-offset: 3px; border-radius: 8px; }
-@media (max-width: 420px) { h1 { font-size: 34px; } header p { font-size: 17px; } .screens li { width: 190px; } }
+a:focus-visible, select:focus-visible, .screens:focus-visible { outline: 3px solid #FFD84D; outline-offset: 3px; border-radius: 8px; }
+@media (max-width: 420px) { h1 { font-size: min(34px, 8vw); } header p { font-size: 17px; } .screens li { width: 190px; } }

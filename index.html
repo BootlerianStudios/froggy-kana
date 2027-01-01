@@ -10,18 +10,29 @@
 </head>
 <body>
 <header>
+<label class="language" hidden>
+<span>Language</span>
+<select id="language">
+<option value="en" lang="en">English</option>
+<option value="pl" lang="pl">Polski</option>
+<option value="de" lang="de">Deutsch</option>
+<option value="fr" lang="fr">Français</option>
+<option value="es" lang="es">Español</option>
+<option value="pt" lang="pt-BR">Português</option>
+</select>
+</label>
 <img src="frog.png" alt="" width="150" height="150">
-<h1>Froggy Kana</h1>
+<h1 translate="no">Froggy Kana</h1>
 <p>Learn to read and write Japanese, a few characters a day. Questions, a mistake in a word, or an idea? Write to us and say which device you use.</p>
 <a class="button" href="mailto:bootlerian@gmail.com">bootlerian@gmail.com</a>
 </header>
 <ul class="screens" tabindex="0" aria-label="Pictures of the app">
-<li><img src="home.png" width="520" height="1131" alt="A row of hiragana with a memory hook and a word for each character">Learn hiragana and katakana</li>
-<li><img src="quiz.png" width="520" height="1131" alt="A quiz: how is ひ read?">Practice with quick quizzes</li>
-<li><img src="write.png" width="520" height="1131" alt="Tracing ぬ with numbered strokes and an arrow">Write with your finger</li>
-<li><img src="lesson.png" width="520" height="1131" alt="A kanji lesson with big, small, new and old">Meet your first kanji</li>
-<li><img src="read.png" width="520" height="1131" alt="Matching romaji to the words of a Japanese sentence">Read short stories</li>
-<li><img src="game.png" width="520" height="1131" alt="A kappa drums while you tap the matching character">Play Kappa’s drum game</li>
+<li><img src="home.png" width="520" height="1131" alt="A row of hiragana with a memory hook and a word for each character" lang="en"><span>Learn hiragana and katakana</span></li>
+<li><img src="quiz.png" width="520" height="1131" alt="A quiz: how is ひ read?" lang="en"><span>Practice with quick quizzes</span></li>
+<li><img src="write.png" width="520" height="1131" alt="Tracing ぬ with numbered strokes and an arrow" lang="en"><span>Write with your finger</span></li>
+<li><img src="lesson.png" width="520" height="1131" alt="A kanji lesson with big, small, new and old" lang="en"><span>Meet your first kanji</span></li>
+<li><img src="read.png" width="520" height="1131" alt="Matching romaji to the words of a Japanese sentence" lang="en"><span>Read short stories</span></li>
+<li><img src="game.png" width="520" height="1131" alt="A kappa drums while you tap the matching character" lang="en"><span>Play Kappa’s drum game</span></li>
 </ul>
 <main>
 <h2>Free, and the unlock</h2>
@@ -64,5 +75,6 @@
 </section>
 </main>
 <footer><p>Froggy Kana is made by Bootlerian Studios. <a href="privacy.html">Privacy policy</a></p></footer>
+<script src="lang.js"></script>
 </body>
 </html>
